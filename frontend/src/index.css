@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+html {
+  min-width: 320px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+}
+
+html[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+html[data-theme='light'] {
+  color-scheme: light;
+}
+
+html[data-theme='dark'] input,
+html[data-theme='dark'] textarea,
+html[data-theme='dark'] select {
+  color: #F9FBC3;
+  caret-color: #EF88AD;
+}
+
+html[data-theme='dark'] input::selection,
+html[data-theme='dark'] textarea::selection {
+  background: #EF88AD;
+  color: #3a0519;
+}
+
+html[data-theme='dark'] input:-webkit-autofill,
+html[data-theme='dark'] input:-webkit-autofill:hover,
+html[data-theme='dark'] input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #F9FBC3;
+  box-shadow: 0 0 0 1000px #26030f inset;
+  transition: background-color 9999s ease-in-out 0s;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+img,
+video {
+  max-width: 100%;
+}
+
+button,
+a,
+[role='button'] {
+  cursor: pointer;
+}
+
+button:disabled,
+button[disabled] {
+  cursor: not-allowed;
+}
+
+
+

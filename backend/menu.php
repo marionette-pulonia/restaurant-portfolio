@@ -1,0 +1,9 @@
+<?php
+
+// The server is the source of truth for order prices. Browser-sent prices are never trusted.
+return [
+    'Dark Chocolate Cake' => ['category' => 'Menu', 'price' => 9.50], 'Honey Cake' => ['category' => 'Menu', 'price' => 8.50], 'Pink Macaron' => ['category' => 'Menu', 'price' => 4.75], 'Strawberry Cheesecake' => ['category' => 'Menu', 'price' => 9.50], 'Red Velvet' => ['category' => 'Menu', 'price' => 9.50], 'Cupcake' => ['category' => 'Menu', 'price' => 4.00], 'Lemon Tart' => ['category' => 'Menu', 'price' => 9.00], 'Strawberry Milkshake' => ['category' => 'Menu', 'price' => 8.00], 'Ube Cake' => ['category' => 'Menu', 'price' => 10.50],
+    'Banana Cake' => ['category' => 'Cakes', 'price' => 8.50], 'Battenberg Cake' => ['category' => 'Cakes', 'price' => 10.00], 'Carrot Cake' => ['category' => 'Cakes', 'price' => 9.00], 'Charlotte Cake' => ['category' => 'Cakes', 'price' => 8.00], 'Brownie Cake' => ['category' => 'Cakes', 'price' => 9.50], 'Bundt Cake' => ['category' => 'Cakes', 'price' => 8.00], 'Chocolate Lava Cake' => ['category' => 'Cakes', 'price' => 9.00], 'Coconut Cake' => ['category' => 'Cakes', 'price' => 9.50], 'Fruit Cake' => ['category' => 'Cakes', 'price' => 9.00], 'Swiss Roll Cake' => ['category' => 'Cakes', 'price' => 8.00],
+    'Tea' => ['category' => 'Drinks', 'price' => 3.50], 'Milkshake' => ['category' => 'Drinks', 'price' => 8.00], 'Pembe Milkshake' => ['category' => 'Drinks', 'price' => 8.00], 'Coffee' => ['category' => 'Drinks', 'price' => 4.50], 'Iced Tea' => ['category' => 'Drinks', 'price' => 3.50], 'Hot Chocolate' => ['category' => 'Drinks', 'price' => 5.00], 'Lemonade' => ['category' => 'Drinks', 'price' => 3.50],
+    'Ice Cream' => ['category' => 'Ice Cream', 'price' => 5.00], 'Vanilla Ice Cream' => ['category' => 'Ice Cream', 'price' => 5.00], 'Strawberry Ice Cream' => ['category' => 'Ice Cream', 'price' => 5.50], 'Chocolate Ice Cream' => ['category' => 'Ice Cream', 'price' => 5.50],
+];
